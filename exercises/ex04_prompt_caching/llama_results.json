@@ -1,0 +1,227 @@
+{
+  "model": "C:/Users/vuqt1/AppData/Local/Temp/claude/s/849125614598/scratchpad/models/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+  "results": [
+    {
+      "layout": "prefix ổn định trước",
+      "hits": 9,
+      "misses": 1,
+      "hit_rate": 0.9,
+      "token_reuse": 0.896723163841808,
+      "ttft_ms_median": 83.99920000010752,
+      "ttft_ms_mean": 96.9376888891323,
+      "rows": [
+        {
+          "ttft_ms": 5953.811100000166,
+          "prompt_ms": 5920.409,
+          "prefill_tokens": 7965,
+          "cached_tokens": 0,
+          "order_id": "A1",
+          "prompt_tokens": 7965,
+          "prefix_tokens": 7932,
+          "hit": false
+        },
+        {
+          "ttft_ms": 256.36040000063076,
+          "prompt_ms": 225.456,
+          "prefill_tokens": 29,
+          "cached_tokens": 7936,
+          "order_id": "B2",
+          "prompt_tokens": 7965,
+          "prefix_tokens": 7932,
+          "hit": true
+        },
+        {
+          "ttft_ms": 76.38090000000375,
+          "prompt_ms": 55.826,
+          "prefill_tokens": 29,
+          "cached_tokens": 7936,
+          "order_id": "C3",
+          "prompt_tokens": 7965,
+          "prefix_tokens": 7932,
+          "hit": true
+        },
+        {
+          "ttft_ms": 72.95829999929992,
+          "prompt_ms": 55.574,
+          "prefill_tokens": 29,
+          "cached_tokens": 7936,
+          "order_id": "A1",
+          "prompt_tokens": 7965,
+          "prefix_tokens": 7932,
+          "hit": true
+        },
+        {
+          "ttft_ms": 85.54820000063046,
+          "prompt_ms": 54.988,
+          "prefill_tokens": 29,
+          "cached_tokens": 7936,
+          "order_id": "B2",
+          "prompt_tokens": 7965,
+          "prefix_tokens": 7932,
+          "hit": true
+        },
+        {
+          "ttft_ms": 83.99920000010752,
+          "prompt_ms": 54.943,
+          "prefill_tokens": 29,
+          "cached_tokens": 7936,
+          "order_id": "D4",
+          "prompt_tokens": 7965,
+          "prefix_tokens": 7932,
+          "hit": true
+        },
+        {
+          "ttft_ms": 84.56169999954,
+          "prompt_ms": 55.58,
+          "prefill_tokens": 29,
+          "cached_tokens": 7936,
+          "order_id": "E5",
+          "prompt_tokens": 7965,
+          "prefix_tokens": 7932,
+          "hit": true
+        },
+        {
+          "ttft_ms": 63.11620000087714,
+          "prompt_ms": 56.387,
+          "prefill_tokens": 29,
+          "cached_tokens": 7936,
+          "order_id": "F6",
+          "prompt_tokens": 7965,
+          "prefix_tokens": 7932,
+          "hit": true
+        },
+        {
+          "ttft_ms": 85.25050000025658,
+          "prompt_ms": 55.278,
+          "prefill_tokens": 29,
+          "cached_tokens": 7936,
+          "order_id": "G7",
+          "prompt_tokens": 7965,
+          "prefix_tokens": 7932,
+          "hit": true
+        },
+        {
+          "ttft_ms": 64.26380000084464,
+          "prompt_ms": 56.406,
+          "prefill_tokens": 29,
+          "cached_tokens": 7936,
+          "order_id": "H8",
+          "prompt_tokens": 7965,
+          "prefix_tokens": 7932,
+          "hit": true
+        }
+      ]
+    },
+    {
+      "layout": "order ID lên đầu",
+      "hits": 2,
+      "misses": 8,
+      "hit_rate": 0.2,
+      "token_reuse": 0.2003264281230383,
+      "ttft_ms_median": 11266.421899999841,
+      "ttft_ms_mean": 14132.994988888742,
+      "rows": [
+        {
+          "ttft_ms": 4203.454200000124,
+          "prompt_ms": 4194.519,
+          "prefill_tokens": 7965,
+          "cached_tokens": 0,
+          "order_id": "A1",
+          "prompt_tokens": 7965,
+          "prefix_tokens": 7939,
+          "hit": false
+        },
+        {
+          "ttft_ms": 4266.623199999231,
+          "prompt_ms": 4215.385,
+          "prefill_tokens": 7961,
+          "cached_tokens": 4,
+          "order_id": "B2",
+          "prompt_tokens": 7965,
+          "prefix_tokens": 7939,
+          "hit": false
+        },
+        {
+          "ttft_ms": 11266.421899999841,
+          "prompt_ms": 11189.222,
+          "prefill_tokens": 7961,
+          "cached_tokens": 4,
+          "order_id": "C3",
+          "prompt_tokens": 7965,
+          "prefix_tokens": 7939,
+          "hit": false
+        },
+        {
+          "ttft_ms": 135.76029999967432,
+          "prompt_ms": 11.02,
+          "prefill_tokens": 1,
+          "cached_tokens": 7964,
+          "order_id": "A1",
+          "prompt_tokens": 7965,
+          "prefix_tokens": 7939,
+          "hit": true
+        },
+        {
+          "ttft_ms": 114.66380000092613,
+          "prompt_ms": 10.978,
+          "prefill_tokens": 1,
+          "cached_tokens": 7964,
+          "order_id": "B2",
+          "prompt_tokens": 7965,
+          "prefix_tokens": 7939,
+          "hit": true
+        },
+        {
+          "ttft_ms": 11098.096600000645,
+          "prompt_ms": 11023.287,
+          "prefill_tokens": 7961,
+          "cached_tokens": 4,
+          "order_id": "D4",
+          "prompt_tokens": 7965,
+          "prefix_tokens": 7939,
+          "hit": false
+        },
+        {
+          "ttft_ms": 59620.62569999944,
+          "prompt_ms": 59551.545,
+          "prefill_tokens": 7961,
+          "cached_tokens": 4,
+          "order_id": "E5",
+          "prompt_tokens": 7965,
+          "prefix_tokens": 7939,
+          "hit": false
+        },
+        {
+          "ttft_ms": 13542.71510000035,
+          "prompt_ms": 13466.484,
+          "prefill_tokens": 7961,
+          "cached_tokens": 4,
+          "order_id": "F6",
+          "prompt_tokens": 7965,
+          "prefix_tokens": 7939,
+          "hit": false
+        },
+        {
+          "ttft_ms": 13561.188399999082,
+          "prompt_ms": 13490.836,
+          "prefill_tokens": 7961,
+          "cached_tokens": 4,
+          "order_id": "G7",
+          "prompt_tokens": 7965,
+          "prefix_tokens": 7939,
+          "hit": false
+        },
+        {
+          "ttft_ms": 13590.859899999487,
+          "prompt_ms": 13517.823,
+          "prefill_tokens": 7961,
+          "cached_tokens": 4,
+          "order_id": "H8",
+          "prompt_tokens": 7965,
+          "prefix_tokens": 7939,
+          "hit": false
+        }
+      ]
+    }
+  ]
+}
